@@ -52,6 +52,14 @@ public class SocieteArrayList implements IGestion<Employe>, IRechercheAvancee<Em
 
     @Override
     public List<Employe> rechercherParDepartement(String nomDepartement) {
-        return List.of();
+        List<Employe> resultat = new ArrayList<>();
+
+        for (Employe e : listEmp) {
+            if (e.getNomDepartement().equals(nomDepartement)) {
+                resultat.add(e);
+            }
+        }
+
+        return resultat;
     }
 }
